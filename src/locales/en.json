@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "HearMyPay",
+    "tagline": "Independent, accessible payments",
+    "sandboxNotice": "Sandbox demo only. No real funds, bank accounts, or personal data are used."
+  },
+  "nav": {
+    "startDemo": "Start demo",
+    "howItWorks": "How it works",
+    "customerView": "Customer view",
+    "agentView": "Agent view",
+    "voiceSimulator": "Voice / IVR simulator"
+  },
+  "customer": {
+    "availableBalance": "Available balance",
+    "sendMoney": "Send money",
+    "withdrawCash": "Withdraw cash",
+    "history": "Transaction history",
+    "voice": "Voice / phone",
+    "evidence": "Evidence & audit"
+  },
+  "transfer": {
+    "recipient": "Recipient",
+    "selectRecipient": "Select a saved recipient",
+    "amount": "Amount (₦)",
+    "fee": "Fee",
+    "total": "Total",
+    "continueToReview": "Continue to review",
+    "feeNote": "Fee will be calculated after you enter the amount."
+  },
+  "cashout": {
+    "agent": "Agent",
+    "selectAgent": "Select a sandbox agent",
+    "amount": "Cash amount (₦)",
+    "agreedFee": "Agreed fee (₦)",
+    "feeNote": "Sandbox fixture fee: ₦100.00 for cash-out.",
+    "generateReference": "Generate reference"
+  },
+  "review": {
+    "heading": "Review transaction",
+    "amount": "Amount",
+    "fee": "Fee",
+    "total": "Total",
+    "recipient": "Recipient",
+    "agent": "Agent",
+    "expiry": "Expires",
+    "confirm": "Confirm and approve",
+    "cancel": "Cancel",
+    "approveLabel": "Approve — total {total}",
+    "expiryWarning": "This quote expires in {minutes} minutes. You will need to restart."
+  },
+  "agent": {
+    "heading": "Agent portal",
+    "reference": "Customer reference code",
+    "referencePlaceholder": "e.g. HMP-123456",
+    "amount": "Cash amount (₦)",
+    "fee": "Fee (₦)",
+    "submit": "Submit request",
+    "mismatch": "Amount or fee does not match the customer's intent. No transaction has been made.",
+    "instructions": "Open this page in a separate browser window from the customer view."
+  },
+  "voice": {
+    "heading": "Telephone simulator",
+    "simulationNotice": "Simulation only. This is not a real phone call.",
+    "menu": "Press 1 for transfer, 2 to withdraw cash, 3 for balance, 4 to repeat, 0 to exit.",
+    "repeat": "Repeat",
+    "cancel": "Cancel",
+    "keypad": "Telephone keypad",
+    "transcript": "Call transcript"
+  },
+  "status": {
+    "CREATED": "Created",
+    "REVIEW_READY": "Ready for review",
+    "APPROVED": "Approved",
+    "COMMITTED": "Completed",
+    "REJECTED_MISMATCH": "Rejected — amount mismatch",
+    "EXPIRED": "Expired",
+    "CANCELLED": "Cancelled",
+    "FAILED": "Failed"
+  },
+  "errors": {
+    "insufficientFunds": "Insufficient balance for this transaction.",
+    "expired": "This transaction has expired. Please start again.",
+    "mismatch": "The amount or fee submitted by the agent does not match your intent.",
+    "sessionExpired": "Your session has expired. Please start a new demo.",
+    "generic": "Something went wrong. Please try again."
+  },
+  "receipt": {
+    "heading": "Receipt",
+    "reference": "Reference",
+    "amount": "Amount",
+    "fee": "Fee",
+    "total": "Total",
+    "currency": "Currency",
+    "status": "Status",
+    "timestamp": "Completed at",
+    "cashHandover": "Cash handover",
+    "copyReference": "Copy reference"
+  }
+}

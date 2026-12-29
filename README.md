@@ -1,53 +1,104 @@
-# EchoPay
+# HearMyPay
 
-### Your money. Your permission. Your independence.
+An accessible financial interaction prototype for blind and low-vision people.
 
-## The problem
+> **Sandbox demo only.** No real funds, bank accounts, payment processors, or personal data are used. All transactions are simulated.
 
-For millions of people living with visual impairments, everyday financial activities can present unnecessary barriers.
+## What it does
 
-Banking applications, ATMs and point-of-sale terminals frequently depend on visual interaction. When customers cannot independently verify transaction amounts, navigate authentication screens or read receipts, they may need assistance from others, potentially compromising their financial privacy and security.
+HearMyPay lets a customer independently initiate, review and authorize a transfer or cash withdrawal — by keyboard, screen reader, or a simulated telephone IVR — without sharing credentials with a third party.
 
-These challenges become even more significant for people without smartphones or reliable internet access.
+The core security property: an agent cannot silently alter the cash or fee amount. The customer's intent is recorded server-side; a mismatch is rejected before any ledger entry is made.
 
-## Our solution
+## Getting started
 
-EchoPay is an accessible financial interaction and authorization platform designed to help blind and low-vision people independently initiate, understand, authorize and verify financial transactions.
+### Prerequisites
 
-Starting with Nigeria's digital banking and agent banking ecosystem, the project combines accessible web technology, multilingual voice interaction, ordinary telephone access and a secure transaction authorization engine.
+- Node.js 24+
+- npm 11+
+- PostgreSQL 17 (local, for integration tests)
 
-## Planned core capabilities
+### Setup
 
-- Accessible money transfers and balance enquiries.
-- Voice-guided financial interactions in English and Hausa.
-- Feature-phone access through interactive voice response.
-- Independent confirmation of cash withdrawal amounts and fees.
-- Protection against unauthorized transaction modifications within integrated payment workflows.
-- Accessible transaction receipts and discrepancy reporting.
-- Extensible payment and communication integrations for international adoption.
+```bash
+# 1. Install dependencies
+npm ci
 
-## What makes EchoPay different?
+# 2. Copy and fill in env vars
+cp .env.example .env.local
+# Edit .env.local — set SESSION_SECRET and DATABASE_URL
 
-EchoPay goes beyond voice banking. Its central innovation is independently verifiable transaction authorization across different devices.
+# 3. Run the dev server
+npm run dev
+```
 
-For example, when a customer requests a ₦5,000 withdrawal but an agent submits a different amount, the proposed security engine detects the mismatch and prevents authorization within the integrated workflow.
+Open [http://localhost:3000](http://localhost:3000).
 
-The customer can privately review transaction details through an accessible interface or telephone-based interaction.
+### Scripts
 
-## Built locally. Designed globally.
+| Command | Description |
+|---|---|
+| `npm run dev` | Start dev server |
+| `npm run build` | Production build |
+| `npm run typecheck` | TypeScript strict check |
+| `npm run lint` | ESLint |
+| `npm test` | Unit tests (Vitest) |
+| `npm run test:watch` | Unit tests in watch mode |
+| `npm run test:coverage` | Coverage report |
+| `npm run test:integration` | Integration tests (requires DB) |
+| `npm run test:e2e` | Playwright end-to-end tests |
 
-Nigeria is our starting point, but financial accessibility is an international challenge.
+### Database
 
-EchoPay is designed around configurable languages, currencies, communication channels and payment-provider integrations, allowing future adaptation to different financial ecosystems.
+Apply migrations in order:
 
-## Technology
+```bash
+psql $DATABASE_URL -f migrations/001_initial_schema.sql
+psql $DATABASE_URL -f migrations/002_atomic_posting_function.sql
+psql $DATABASE_URL -f migrations/003_rls_and_grants.sql
+psql $DATABASE_URL -f migrations/004_seed_data.sql
+```
 
-The prototype will be built and deployed using AWS Amplify and its official agent skill, with a secure backend, accessible web interfaces and a test financial environment.
+## Project structure
 
-## Project status
+```
+src/
+  app/           Next.js App Router routes and API handlers
+  components/    Accessible reusable UI components
+  features/      Feature modules (transfer, cashout, voice, receipts)
+  lib/domain/    Pure domain logic (money, intents, errors)
+  lib/server/    Server-only modules (db, session, config)
+  lib/adapters/  Sandbox payment and voice simulator adapters
+  locales/       en.json and ha.json locale strings
+migrations/      PostgreSQL schema, posting function, RLS, seed
+tests/
+  unit/          Vitest unit tests (no DB)
+  integration/   Vitest integration tests (real DB)
+  e2e/           Playwright e2e and accessibility tests
+docs/            Full engineering documentation
+```
 
-Echopay is currently in development for the AWS Amplify Your Ideas Hackathon.
+## Security model
 
-The initial prototype will demonstrate secure financial workflows using simulated funds and supported communication test environments. Live banking operations will require authorized financial partners.
+- All client input is untrusted. Session, role and amount validation run server-side only.
+- Ledger writes happen in a single atomic PostgreSQL transaction (`post_sandbox_transaction`). The browser cannot split or retry partial debits.
+- Approvals are single-use. A consumed approval cannot execute a second time.
+- Sessions are isolated. One session cannot read or write another session's data.
+- No real credentials, phone numbers, bank PINs or personal data are collected.
 
-Financial independence should never depend on the ability to see a screen.
+## Documentation
+
+See `docs/` for the full engineering specification:
+
+- `01-product-requirements.md`
+- `02-research-and-validation.md`
+- `03-ux-accessibility.md`
+- `04-system-architecture.md`
+- `05-backend-and-security.md`
+- `06-frontend-and-build-guide.md`
+- `07-testing-and-release.md`
+- `08-aws-deployment.md`
+
+## Status
+
+Currently at **B1** (theme, routes, shell, locale, components). Database wiring (B2) and atomic ledger (B3) are the next stages. See `docs/06-frontend-and-build-guide.md` for the full build order.

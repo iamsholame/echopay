@@ -8,9 +8,6 @@ export default defineConfig({
     testTimeout: 30000,
     // Integration tests run serially to avoid connection pool exhaustion
     pool: 'forks',
-    poolOptions: {
-      forks: { singleFork: true },
-    },
   },
   resolve: {
     alias: {

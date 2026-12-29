@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "HearMyPay",
+    "tagline": "Biyan kuɗi mai sauƙi da samun dama",
+    "sandboxNotice": "Demo ne kawai. Ba a amfani da ainihin kuɗi, asusun banki, ko bayanan sirri."
+  },
+  "nav": {
+    "startDemo": "Fara demo",
+    "howItWorks": "Yadda yake aiki",
+    "customerView": "Duba na abokin ciniki",
+    "agentView": "Duba na wakili",
+    "voiceSimulator": "Mai kwaikwayon murya / IVR"
+  },
+  "customer": {
+    "availableBalance": "Kuɗin da ake da shi",
+    "sendMoney": "Aika kuɗi",
+    "withdrawCash": "Fitar da kuɗi",
+    "history": "Tarihin ma'amaloli",
+    "voice": "Murya / wayar tarho",
+    "evidence": "Shaida da bayanan gwajin"
+  },
+  "transfer": {
+    "recipient": "Mai karɓa",
+    "selectRecipient": "Zaɓi mai karɓa da aka adana",
+    "amount": "Adadin kuɗi (₦)",
+    "fee": "Kuɗin sabis",
+    "total": "Jimla",
+    "continueToReview": "Ci gaba zuwa dubawa",
+    "feeNote": "Za a lissafta kuɗin sabis bayan ka shigar da adadin."
+  },
+  "cashout": {
+    "agent": "Wakili",
+    "selectAgent": "Zaɓi wakili na sandbox",
+    "amount": "Adadin kuɗi na cash (₦)",
+    "agreedFee": "Kuɗin da aka yarda (₦)",
+    "feeNote": "Kuɗin sandbox: ₦100.00 don fitar da kuɗi.",
+    "generateReference": "Ƙirƙiri lambar référence"
+  },
+  "review": {
+    "heading": "Duba ma'amala",
+    "amount": "Adadin kuɗi",
+    "fee": "Kuɗin sabis",
+    "total": "Jimla",
+    "recipient": "Mai karɓa",
+    "agent": "Wakili",
+    "expiry": "Ƙarshen lokaci",
+    "confirm": "Tabbatar da amincewa",
+    "cancel": "Soke",
+    "approveLabel": "Amince — jimla {total}",
+    "expiryWarning": "Wannan farashin zai ƙare a cikin mintina {minutes}. Kana buƙatar sake fara."
+  },
+  "agent": {
+    "heading": "Portal na wakili",
+    "reference": "Lambar référence ta abokin ciniki",
+    "referencePlaceholder": "misali HMP-123456",
+    "amount": "Adadin kuɗi na cash (₦)",
+    "fee": "Kuɗin sabis (₦)",
+    "submit": "Aika buƙata",
+    "mismatch": "Adadin ko kuɗin sabis bai dace da niyyar abokin ciniki ba. Ba a yi ma'amala ba.",
+    "instructions": "Buɗe wannan shafin a wani taga na burauzar daban daga duba na abokin ciniki."
+  },
+  "voice": {
+    "heading": "Mai kwaikwayon wayar tarho",
+    "simulationNotice": "Kwaikwayo kawai. Ba gaske ba ne na wayar tarho.",
+    "menu": "Danna 1 don canja kuɗi, 2 don fitar da kuɗi, 3 don duba ma'auni, 4 don maimaitawa, 0 don fita.",
+    "repeat": "Maimaita",
+    "cancel": "Soke",
+    "keypad": "Keypad na wayar tarho",
+    "transcript": "Rubutun kira"
+  },
+  "status": {
+    "CREATED": "An ƙirƙira",
+    "REVIEW_READY": "An shirya don duba",
+    "APPROVED": "An amince",
+    "COMMITTED": "An kammala",
+    "REJECTED_MISMATCH": "An ƙi — rashin daidaituwa",
+    "EXPIRED": "Ya ƙare",
+    "CANCELLED": "An soke",
+    "FAILED": "Ya gaza"
+  },
+  "errors": {
+    "insufficientFunds": "Ma'auni bai isa don wannan ma'amala ba.",
+    "expired": "Wannan ma'amala ta ƙare. Da fatan za a sake farawa.",
+    "mismatch": "Adadin ko kuɗin sabis da wakili ya aika bai dace da niyyarka ba.",
+    "sessionExpired": "Zaman ka ya ƙare. Da fatan za a fara sabon demo.",
+    "generic": "Wani abu ya gagara. Da fatan za a sake gwadawa."
+  },
+  "receipt": {
+    "heading": "Rasiit",
+    "reference": "Lambar référence",
+    "amount": "Adadin kuɗi",
+    "fee": "Kuɗin sabis",
+    "total": "Jimla",
+    "currency": "Kuɗin ƙasa",
+    "status": "Matsayi",
+    "timestamp": "An kammala a",
+    "cashHandover": "Mika kuɗin cash",
+    "copyReference": "Kwafi lambar référence"
+  }
+}

@@ -1,0 +1,9 @@
+// Amplify Gen 3 configuration placeholder.
+// Populated by: aws amplifygen3 local init --type fullstack
+// Do not commit .amplify/, amplify.local.json, or .secrets/
+// See docs/08-aws-deployment.md for setup instructions.
+{
+  "appId": "",
+  "envName": "local",
+  "version": "1"
+}
