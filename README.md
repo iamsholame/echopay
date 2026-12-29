@@ -1,4 +1,4 @@
-# HearMyPay
+# EchoPay
 
 An accessible financial interaction prototype for blind and low-vision people.
 
@@ -6,7 +6,7 @@ An accessible financial interaction prototype for blind and low-vision people.
 
 ## What it does
 
-HearMyPay lets a customer independently initiate, review and authorize a transfer or cash withdrawal — by keyboard, screen reader, or a simulated telephone IVR — without sharing credentials with a third party.
+EchoPay lets a customer independently initiate, review and authorize a transfer or cash withdrawal — by keyboard, screen reader, or a simulated telephone IVR — without sharing credentials with a third party.
 
 The core security property: an agent cannot silently alter the cash or fee amount. The customer's intent is recorded server-side; a mismatch is rejected before any ledger entry is made.
 

@@ -2,7 +2,7 @@ import "server-only"
 import { cookies } from "next/headers"
 import crypto from "node:crypto"
 
-const SESSION_COOKIE = "hearmypay_session"
+const SESSION_COOKIE = "echopay_session"
 
 export interface SessionPayload {
   sessionId: string

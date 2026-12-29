@@ -1,4 +1,4 @@
--- HearMyPay initial schema
+-- EchoPay initial schema
 -- All amounts in integer minor units (kobo for NGN). No floating-point money.
 -- UUID primary keys, UTC timestamps, session-scoped rows.
 -- Run with a privileged connection; application role uses restricted grants below.

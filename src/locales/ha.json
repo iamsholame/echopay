@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "HearMyPay",
+    "name": "EchoPay",
     "tagline": "Biyan kuɗi mai sauƙi da samun dama",
     "sandboxNotice": "Demo ne kawai. Ba a amfani da ainihin kuɗi, asusun banki, ko bayanan sirri."
   },
@@ -52,7 +52,7 @@
   "agent": {
     "heading": "Portal na wakili",
     "reference": "Lambar référence ta abokin ciniki",
-    "referencePlaceholder": "misali HMP-123456",
+    "referencePlaceholder": "misali ECP-123456",
     "amount": "Adadin kuɗi na cash (₦)",
     "fee": "Kuɗin sabis (₦)",
     "submit": "Aika buƙata",

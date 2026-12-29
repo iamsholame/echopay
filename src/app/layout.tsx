@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "HearMyPay — Accessible payments demo",
+  title: "EchoPay — Accessible payments demo",
   description:
     "An accessible financial interaction prototype for blind and low-vision people. Sandbox demo — no real funds.",
 };

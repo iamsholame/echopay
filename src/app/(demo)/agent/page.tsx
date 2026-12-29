@@ -32,7 +32,7 @@ export default function AgentPortal() {
             type="text"
             autoComplete="off"
             required
-            placeholder="e.g. HMP-123456"
+            placeholder="e.g. ECP-123456"
             className="rounded-lg border border-[var(--color-border)] px-4 py-2.5 text-base text-[var(--color-text)] placeholder:text-[var(--color-muted)] focus:outline-none focus:ring-2 focus:ring-[var(--color-focus)]"
           />
         </div>

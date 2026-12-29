@@ -6,7 +6,7 @@ export default function HomePage() {
       {/* ── Header ── */}
       <header className="border-b border-[var(--color-border)] bg-[var(--color-surface)] px-6 py-4">
         <span className="font-semibold text-[var(--color-primary)] text-lg tracking-tight">
-          HearMyPay
+          EchoPay
         </span>
       </header>
 
@@ -25,7 +25,7 @@ export default function HomePage() {
           Independent, accessible payments
         </h1>
         <p className="text-lg text-[var(--color-muted)] mb-10 leading-relaxed">
-          HearMyPay lets blind and low-vision people independently initiate,
+          EchoPay lets blind and low-vision people independently initiate,
           review, and authorize transactions — by voice, keyboard, or screen
           reader — without sharing credentials with a third party.
         </p>
@@ -92,7 +92,7 @@ export default function HomePage() {
       </main>
 
       <footer className="border-t border-[var(--color-border)] px-6 py-4 text-sm text-[var(--color-muted)] text-center">
-        HearMyPay — sandbox prototype · no real banking services
+        EchoPay — sandbox prototype · no real banking services
       </footer>
     </div>
   );

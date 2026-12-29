@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "HearMyPay",
+    "name": "EchoPay",
     "tagline": "Independent, accessible payments",
     "sandboxNotice": "Sandbox demo only. No real funds, bank accounts, or personal data are used."
   },
@@ -52,7 +52,7 @@
   "agent": {
     "heading": "Agent portal",
     "reference": "Customer reference code",
-    "referencePlaceholder": "e.g. HMP-123456",
+    "referencePlaceholder": "e.g. ECP-123456",
     "amount": "Cash amount (₦)",
     "fee": "Fee (₦)",
     "submit": "Submit request",

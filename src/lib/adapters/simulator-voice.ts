@@ -24,8 +24,8 @@ export interface VoicePrompt {
 export const PROMPTS: Record<string, VoicePrompt> = {
   greeting: {
     key: "greeting",
-    en: "Welcome to HearMyPay.",
-    ha: "Barka da zuwa HearMyPay.",
+    en: "Welcome to EchoPay.",
+    ha: "Barka da zuwa EchoPay.",
   },
   mainMenu: {
     key: "mainMenu",

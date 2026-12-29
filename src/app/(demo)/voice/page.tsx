@@ -24,7 +24,7 @@ export default function VoiceSimulator() {
         >
           <p>
             <span className="font-medium text-[var(--color-text)]">System:</span>{" "}
-            Welcome to HearMyPay. Press 1 for transfer, 2 to withdraw cash, 3
+            Welcome to EchoPay. Press 1 for transfer, 2 to withdraw cash, 3
             for balance, 4 to repeat, 0 to exit.
           </p>
         </div>

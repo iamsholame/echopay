@@ -54,7 +54,7 @@ export async function POST(req: NextRequest) {
 
     // TODO (B3): persist intent, derive quote, store digest in DB
     const intentId = crypto.randomUUID()
-    const reference = `HMP-${Math.random().toString(36).slice(2, 8).toUpperCase()}`
+    const reference = `ECP-${Math.random().toString(36).slice(2, 8).toUpperCase()}`
     const expiresAt = new Date(Date.now() + 5 * 60 * 1000)
 
     return NextResponse.json(

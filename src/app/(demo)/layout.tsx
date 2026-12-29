@@ -10,7 +10,7 @@ export default function DemoLayout({ children }: { children: React.ReactNode }) 
             href="/"
             className="font-semibold text-[var(--color-primary)] hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-focus)] rounded"
           >
-            HearMyPay
+            EchoPay
           </Link>
           <div className="flex items-center gap-4 text-sm">
             <Link href="/customer" className="text-[var(--color-muted)] hover:text-[var(--color-text)] transition-colors">Customer</Link>
@@ -26,7 +26,7 @@ export default function DemoLayout({ children }: { children: React.ReactNode }) 
       </main>
 
       <footer className="border-t border-[var(--color-border)] px-6 py-3 text-xs text-[var(--color-muted)] text-center">
-        HearMyPay sandbox — no real funds · <Link href="/demo" className="underline">Reset demo</Link>
+        EchoPay sandbox — no real funds · <Link href="/demo" className="underline">Reset demo</Link>
       </footer>
     </div>
   )
